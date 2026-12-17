@@ -1,0 +1,18 @@
+DoceDados — Instruções de execução
+
+1. Requisitos
+
+- PostgreSQL e pgAdmin instalados.
+- PHP instalado e disponível no terminal.
+- Extensão `pdo_pgsql` habilitada no arquivo `php.ini` na pasta C:/php
+
+2. Conexão
+
+Ajuste o arquivo config.exemplo.php para config.php na raiz do projeto:
+
+Substitua sua_senha pela senha do seu usuário do PostgreSQL. Ajuste os demais dados, se necessário.
+
+Com o PostgreSQL e VsCode em execução, abra o terminal na raiz do projeto e execute:
+
+php -S localhost:8000 -t aplicacao
+Acesse http://localhost:8000 no navegador.
