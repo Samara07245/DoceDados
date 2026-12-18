@@ -4,7 +4,7 @@ DoceDados — Instruções de execução
 
 - PostgreSQL e pgAdmin instalados.
 - PHP instalado e disponível no terminal.
-- Extensão `pdo_pgsql` habilitada no arquivo `php.ini` na pasta C:/php
+- Extensão pdo_pgsql habilitada no arquivo php.ini na pasta C:/php
 
 2. Conexão
 
